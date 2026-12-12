@@ -9,8 +9,8 @@
 
 ---
 ## Internship
-
-- **[AgiBot Tech](https://github.com/AgibotTech)** · Robotics Software Intern *(current)*
+- **[Astribot](https://github.com/Astribot-Dev)** · Robotics Algorithm Engineer Engineer *(current)*
+- **[AgiBot Tech](https://github.com/AgibotTech)** · Robotics Software Intern 
 - **[Fourier Intelligence](https://github.com/FFTAI)** · Humanoid Robot System Software Intern *(2026)*
 - **Zeno Robotics** · Robotic Arm Algorithm Intern *(2025)*
 
